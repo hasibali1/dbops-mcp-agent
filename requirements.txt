@@ -1,0 +1,10 @@
+# Core: no third-party dependencies. Demo mode and the built-in JSON-RPC
+# MCP transport run on the Python 3.10+ standard library alone.
+#
+# Optional extras (install only what your backend needs):
+#   pip install "mcp>=1.0"              # official MCP SDK transport (preferred when present)
+#   pip install "psycopg[binary]>=3.1"  # PostgreSQL backend
+#   pip install "pyodbc>=5.0"           # SQL Server backend (needs an ODBC driver)
+#
+# Or with the package extras:
+#   pip install ".[mcp,postgres]"

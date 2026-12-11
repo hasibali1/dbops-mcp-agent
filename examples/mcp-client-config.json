@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+        "dbops": {
+            "args": [
+                "-m",
+                "dbops_mcp_agent"
+            ],
+            "command": "python",
+            "cwd": "/path/to/dbops-mcp-agent",
+            "env": {
+                "DBOPS_AUDIT_LOG": "/path/to/dbops-audit.jsonl",
+                "DBOPS_BACKEND": "demo"
+            }
+        }
+    }
+}

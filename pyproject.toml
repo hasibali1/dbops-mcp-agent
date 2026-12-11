@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dbops-mcp-agent"
+version = "0.1.0"
+description = "Safe database operations as MCP tools: read-only by default, guardrailed, audited."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Hasib Ahmed" }]
+keywords = ["mcp", "database", "postgresql", "sql-server", "dbops", "ai-agents"]
+# Core has zero dependencies: demo mode and the built-in JSON-RPC transport
+# run on the standard library alone.
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.0"]                 # official MCP SDK transport (preferred)
+postgres = ["psycopg[binary]>=3.1"]
+sqlserver = ["pyodbc>=5.0"]
+all = ["mcp>=1.0", "psycopg[binary]>=3.1", "pyodbc>=5.0"]
+
+[project.scripts]
+dbops-mcp-agent = "dbops_mcp_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["dbops_mcp_agent*"]
